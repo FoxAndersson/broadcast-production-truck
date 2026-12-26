@@ -1,6 +1,6 @@
 <p align="center"><img src="logo.png" alt="BPT" width="320"></p>
 
-# iRacing Broadcast Production Truck
+# Broadcast Production Truck
 
 Control panels for a broadcast with **iRacing Live Timing** (SDK Gaming): overlays, drivers, cameras, replay, names and texts, in small windows that stay on top of OBS.
 
